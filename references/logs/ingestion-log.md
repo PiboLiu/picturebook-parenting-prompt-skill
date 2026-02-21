@@ -2,3 +2,31 @@
 
 - Format:
   - `[timestamp_utc] book_slug=<slug> added=<n> skipped=<n> source=<type> notes=<short summary>`
+- [2026-02-21T14:11:59Z] book_slug=ref-001-31f483 added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-002-126ff2 added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-003-dd945f added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-004-a041fd added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-005-c97742 added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-006-c748c4 added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-007-780bab added=2 skipped=0 source=pdf
+- [2026-02-21T14:11:59Z] book_slug=ref-008-7ffa4e added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-009-af2e24 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-010-2a2ff0 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-011-1d0dd7 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-012-ae3b95 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-013-0589e5 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-014-7abe81 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-015-0a7a7b added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-016-2f7ad7 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-017-6991d0 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-018-9cea7b added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-019-b22601 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-020-62fdd9 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-021-6baa93 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-022-cd3dca added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-023-14f2fb added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-024-882415 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-025-fab2ac added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-026-b9828b added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-027-901357 added=2 skipped=0 source=pdf
+- [2026-02-21T14:12:00Z] book_slug=ref-029-149399 added=2 skipped=0 source=pdf

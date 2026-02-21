@@ -40,6 +40,8 @@ For prompt generation:
 
 Optional inputs:
 - `visual_style`
+- `group_image_count`
+- `theme`
 - `character_constraints`
 - `negative_constraints`
 
@@ -61,24 +63,31 @@ If structured JSON cards are available, use:
 
 ## Workflow B: Generate Single-Page Prompt
 
-1. Parse request (`page_goal`, `child_age`, `scene_brief`).
-2. Normalize age band using `references/age-bands.md`.
-3. Retrieve top technique cards from `references/indices/technique-index.md`.
-4. Convert selected techniques into visual directives using `references/visual-mapping.md`.
-5. Build prompt blocks according to `references/seedream45-prompt-rules.md`.
-6. Run quality checks:
+1. Parse request (`page_goal`, `child_age`, `scene_brief`, optional `group_image_count`, `theme`, `visual_style`).
+2. Build and always return a `request_profile` block:
+   - `applicable_age_months`
+   - `image_count`
+   - `theme`
+   - `style`
+3. If any of the above are missing from user input, infer and fill them, then list inferred keys in `request_profile.inferred_fields` with short reasons in `request_profile.inference_basis`.
+4. Normalize age band using `references/age-bands.md`.
+5. Retrieve top technique cards from `references/indices/technique-index.md`.
+6. Convert selected techniques into visual directives using `references/visual-mapping.md`.
+7. Build prompt blocks according to `references/seedream45-prompt-rules.md`.
+8. Run quality checks:
    - grounding fidelity
    - age appropriateness
    - visual specificity
    - parenting alignment
    - Seedream usability
-7. Format result with `assets/output-template.md`.
-8. If inference is used, explicitly populate `inference_note`.
+9. Format result with `assets/output-template.md`.
+10. If inference is used, explicitly populate `inference_note`.
 
 ## Output Contract
 
 Always return:
-- `prompt_cn`
+- `request_profile` (`applicable_age_months`, `image_count`, `theme`, `style`)
+- `pages` (list; at least one page item with `prompt_cn`)
 - `source_grounding` (technique IDs + source locator)
 - `safety_and_age_check`
 - `revision_suggestions`
@@ -93,7 +102,8 @@ Optional:
 - Never output prompt without source grounding unless user explicitly requests free-creative mode.
 - Keep inference bounded and marked (`inference_note`).
 - Keep prompts age-safe and psychologically safe.
-- Keep output scoped to one page only.
+- Prefer one page by default; for group requests return multi-page list and keep each page self-contained.
+- When user omits age/style/theme/count, fill them in `request_profile` instead of leaving blanks.
 
 ## Quick Commands
 

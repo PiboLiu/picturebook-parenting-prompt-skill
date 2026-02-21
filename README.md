@@ -60,7 +60,16 @@ python3 scripts/score_prompt.py \
 
 ## 输出约定
 
-每页建议输出字段：
+固定先输出 `request_profile`（无论用户是否提供完整参数）：
+
+- `applicable_age_months`（适用月龄）
+- `image_count`（组图数量）
+- `theme`（主题）
+- `style`（风格）
+- `inferred_fields`（哪些字段是自动补全）
+- `inference_basis`（自动补全依据）
+
+然后输出 `pages` 列表，每页建议字段：
 
 - `page_no`
 - `prompt_cn`
